@@ -7,7 +7,9 @@
   "npmClient": "pnpm",
   "command": {
     "publish": {
-      "registry": "http://localhost:4873"
+      "registry": "http://localhost:4873",
+      "conventionalCommits": false,
+      "message": "chore(release): publish %s"
     }
   }
 }
