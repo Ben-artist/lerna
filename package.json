@@ -1,0 +1,35 @@
+{
+  "name": "lerna",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "bootstrap": "lerna bootstrap",
+    "clean": "lerna clean",
+    "build": "lerna run build",
+    "test": "lerna run test",
+    "dev": "lerna run dev",
+    "version": "lerna version",
+    "publish": "lerna publish",
+    "list": "lerna list",
+    "changed": "lerna changed",
+    "type-check": "lerna run type-check",
+    "publish:private": "./scripts/publish-to-verdaccio.sh",
+    "verdaccio": "verdaccio --config verdaccio-config.yaml",
+    "hooks": "npx lerna run dev --scope=@tsk/hooks",
+    "utils": "npx lerna run dev --scope=@tsk/utils"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.15.0",
+  "dependencies": {
+    "lerna": "^8.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.9.2"
+  }
+}

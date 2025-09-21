@@ -1,0 +1,5 @@
+---
+alwaysApply: true
+desc: |
+  本项目是一个基于 Lerna 的 monorepo 仓库，适合管理多个 npm 包。所有子包都位于 packages 目录下，使用 pnpm 作为包管理器。通过 lerna，可以统一安装依赖、构建、测试和发布各个子包，提升多包项目的开发效率和一致性。
+---

@@ -1,0 +1,23 @@
+{
+  "name": "@tsk/hooks",
+  "version": "1.0.0",
+  "publishConfig": {
+    "registry": "http://localhost:4873"
+  },
+  "description": "",
+  "main": "index.ts",
+  "types": "index.ts",
+  "scripts": {
+    "dev": "npx ts-node -r tsconfig-paths/register index.ts",
+    "build": "npx tsc",
+    "start": "node dist/index.js",
+    "type-check": "npx tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.15.0",
+  "dependencies": {
+    "@tsk/utils": "workspace:*"
+  }
+}

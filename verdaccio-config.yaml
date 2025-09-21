@@ -1,0 +1,50 @@
+# Verdaccio 配置文件
+storage: ./storage
+plugins: ./plugins
+
+web:
+  title: TSK Private Registry
+  logo: https://verdaccio.org/img/logo/symbol/svg/verdaccio-tiny.svg
+  primary_color: "#4b5e40"
+  scope: "@tsk"
+  sort_packages: asc
+
+auth:
+  htpasswd:
+    file: ./htpasswd
+    max_users: 1000
+
+packages:
+  # 允许发布 @tsk 作用域的包
+  '@tsk/*':
+    access: $all
+    publish: $authenticated
+    unpublish: $authenticated
+    proxy: npmjs
+
+  # 代理其他包到 npmjs
+  '**':
+    access: $all
+    publish: $authenticated
+    unpublish: $authenticated
+    proxy: npmjs
+
+# 上游仓库配置
+uplinks:
+  npmjs:
+    url: https://registry.npmjs.org/
+
+# 日志配置
+logs:
+  - { type: stdout, format: pretty, level: http }
+
+# 监听配置
+listen: 0.0.0.0:4873
+
+# 安全配置
+security:
+  api:
+    legacy: true
+  web:
+    sign:
+      expiresIn: 7d
